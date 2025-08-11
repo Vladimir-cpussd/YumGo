@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="index.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css" />
+    <title>YumGo</title>
+</head>
+<body>
+    <header>
+        <section class="title">
+            <logo>
+                <img src="./logo.jpg" class="logo">
+            </logo>
+
+            <delivery-name class="delivery-name">
+                <p>YumGo</p>
+            </delivery-name>
+
+            <address id="address" class="address">
+                
+            </address> 
+            <offers class="offers">
+
+            </offers>
+
+            <delivery-method class="delivery-method">
+                <button class="btn" id="self-delivery">самовывоз</button>
+                <button class="btn" id="delivery">доставка</button>
+            </delivery-method>
+
+
+
+
+
+
+            
+            <basket class="basket">
+                <a href="./basket.html" class="basket">корзина</a>
+            </basket>
+            <accound class="account">
+                <button class="login">войти</button>
+            </accound>
+        </section>
+    </header>
+    
+    <menu-line class="menu-line">
+            <button class="food" data-category="pizza">пицца</button>
+            <button class="food" data-category="rolls">роллы</button>
+            <button class="food" id="business-lunch">ланч</button>
+            <button class="food" data-category="breakfasts">завтраки</button>
+            <button class="food" id="salads">салаты</button>
+            <button class="food" id="soups">супы</button>
+            <button class="food" id="drinks">напитки</button>
+            <button class="food" id="desserts">десерты</button>
+            <button class="food" id="bread">хлеб</button>
+            <button class="food" id="sauces">соусы</button>
+        </menu-line>
+
+    <main class="main-block">
+
+
+        
+
+
+        <div class="cards-container">
+            <a class="card-info news">новинки</a>
+            <a class="card-info cooperation">сотрудничество</a>
+            <a class="card-info legends">легенды меню</a>
+            
+        </div>
+
+<div class="advertising">
+    <div class="about-us">
+        <h1 class="head-line">
+            YumGo — Вкусная доставка прямо к вашему порогу!
+        </h1>
+        <p class="description">
+            Добро пожаловать в YumGo — ваш надежный помощник в мире вкусной и свежей еды. <br>Мы предлагаем широкий ассортимент блюд: ароматные пиццы, аппетитные роллы, сытные завтраки и многое другое. <br>Наслаждайтесь любимыми блюдами, не выходя из дома или офиса — мы быстро доставим их прямо к вам!
+
+            <br>В YumGo мы ценим качество, свежесть и разнообразие. Закажите у нас и окунитесь в мир ярких вкусов и приятных сюрпризов. Быстро, удобно, вкусно — это всё о YumGo!
+        </p>
+    </div>
+            <div class="swiper mySwiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide genshin"></div>
+                    <div class="swiper-slide smuzi"></div>
+                    <div class="swiper-slide smuzi1"></div>
+                    
+                </div>
+
+                
+                <div class="swiper-button-next"></div>
+                <div class="swiper-button-prev"></div>
+
+                
+                <div class="swiper-pagination"></div>
+            </div>
+</div>
+
+        <div class="products-container" id="products-container"></div>
+        
+
+
+    </main>
+
+
+    <footer>
+
+    </footer>
+<script type="module" src="./index.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+<script>
+
+document.addEventListener('DOMContentLoaded', () => {
+  const swiper = new Swiper('.mySwiper', {
+    slidesPerView: 1,
+    spaceBetween: 5,
+    loop: true,
+    navigation: {
+      nextEl: '.swiper-button-next',
+      prevEl: '.swiper-button-prev',
+    },
+    pagination: {
+      el: '.swiper-pagination',
+      clickable: true,
+    },
+    autoplay: {
+        delay: 3000,
+        disableOnInteration: false,
+        speed: 1000,
+    },
+    speed: 2000,
+    
+  });
+});
+
+</script>
+</body>
+
+
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="index.css">
+    <title>YumGo</title>
+</head>
+<body>
+<h1>Ваша корзина</h1>
+<button id="clear-cart">Очистить корзину</button>
+
+<div id="cart-container"></div>
+
+<script>
+  
+   const clearButton = document.getElementById('clear-cart');
+  const container = document.getElementById('cart-container');
+
+
+  clearButton.addEventListener('click', () => {
+    localStorage.removeItem('cart');
+    
+    container.innerHTML = '<p>Корзина пуста</p>';
+  });
+
+ 
+  const cartItems = JSON.parse(localStorage.getItem('cart')) || [];
+
+  if (cartItems.length === 0) {
+    container.innerHTML = '<p>Корзина пуста</p>';
+  } else {
+    cartItems.forEach(item => {
+      container.innerHTML += `
+        <div class="cart-item">
+          <img src="${item.image}" alt="${item.name}" width="50" />
+          <h3>${item.name}</h3>
+          <p>Количество: ${item.quantity}</p>
+          <p>Цена за шт.: ${item.price}</p>
+          <p>Общая цена: ${parseFloat(item.price) * item.quantity}</p>
+        </div>`;
+    });
+  }
+</script>
+</body>
+</html>

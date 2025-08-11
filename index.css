@@ -1,0 +1,400 @@
+body {
+    margin: 0 auto;
+    padding: 0;
+    max-width: 1400px;
+    width: 100%;
+    background-color: rgb(255, 255, 255);
+    justify-content: center;
+}
+
+.title {
+    width: 100%;
+    height: 10%;
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    gap: 1vh;
+    align-items: center;
+    
+}
+
+@media (max-width: 500px) {  
+    .title{
+        flex-direction: column;
+    }
+   .delivery-method {
+    display: none !important;
+   }
+   .delivery-name {
+    font-size: 3vh !important;
+   }
+   .cards-container {
+    justify-content: normal !important;
+   }
+   .login {
+    top: -10px !important;
+   }
+   .card {
+    margin: 1vh !important; 
+    width: 60vh !important;
+    height: 30vh !important;
+    background-color: rgb(247, 247, 247);
+    border: 2px solid #d7d7d7;
+    border-radius: 8px;
+    overflow: hidden;
+    padding: 1vh;
+    display: flex !important;
+    flex-wrap: wrap;
+}
+    
+
+    .product-name {
+        text-decoration: double;
+        font-weight: 600;
+        font-size: 2vh;
+    }
+
+
+    .product-image {
+        width: 20vh !important;
+        height: 15vh !important;
+    }
+
+    .product-description {
+        width: 15vh !important;
+        height: 10vh !important;
+        color: #5a5a5a;
+        font-size: 1.5vh;
+        display: block !important;
+        
+    }
+    .phone {
+        margin-left: 1vh;
+    }
+    .price-buy {
+       
+        display: flex !important;
+        font-size: 1.5vh;
+    }
+
+    .product-size {
+        font-size: 2vh;
+        
+    }
+
+    .product-price {
+        font-weight: 600;
+        margin-left: 3vh;
+    }
+
+    .buy {
+        display: none;
+    }
+    .advertising {
+        display: none !important;
+    }
+    .logo {
+        display: none;
+    }
+}
+
+.logo {
+    width: 15vh;
+    height: 15vh;
+}
+
+.login {
+    background-color: #2f00ff;
+    width: 10vh;
+    height: 4vh;
+    border-radius: 10px;
+    border: none;
+    color: #ffffff;
+    font-weight: 600;
+    font-size: medium;
+    margin-right: 3vh;
+}
+
+.delivery-name {
+    
+    
+    font-size: 4vh;
+    background-color: rgb(255, 255, 255);
+    font-family: 'Norse-Bold';
+    
+    
+}
+
+.address {
+    position: fixed;
+}
+
+.delivery-method {
+    margin-left: auto;
+    
+    
+    display: inline-flex;
+    border: 2px solid #d7d7d7;
+    border-radius: 8px;
+    overflow: hidden;
+    
+}
+
+.basket {
+    text-decoration: none;
+    color: #ffffff;
+    background-color: #2500c9;
+    padding: 1vh;
+    border-radius: 2vh;
+    font-size: medium;
+    font-weight: 600;
+}
+.basket:hover {
+    background-color: #2500c9;
+}
+
+.modal-self-delivery {
+    position: absolute;
+    width: 50vh;
+    height: 50vh;
+    z-index: -1;
+    background-color: #2f00ff;
+    margin-left: 25%;
+    margin-top: 20%;
+}
+
+
+
+
+.btn {
+    width: 13vh;
+    font-size: 2vh;
+}
+
+
+.account {
+    margin-left: auto;
+    margin-right: 10px;
+}
+
+
+.cards-container {
+    display: flex;
+    overflow-x: auto;
+    gap: 1vh;
+    padding: 2vh;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    margin: 3vh;
+    height: 23vh;
+    scroll-behavior: smooth; 
+    justify-content: center;
+    text-align: center;
+}
+
+.card-info {
+    width: 17vh;
+    height: 20vh;
+    background-color: #2f00ff;
+    scroll-snap-align: start;
+    flex: 0 0 auto; 
+    border-radius: 7px;
+    padding: 1vh;
+    color: rgb(255, 255, 255);
+    font-size: 2vh;
+    transition: all 0.3s;
+    font-weight: 800;
+    text-shadow:  -1px -1px 0 #5a5a5a, 1px -1px 0 #5a5a5a, -1px 1px 0 #5a5a5a, 1px 1px 0 #5a5a5a;
+}
+
+.card-info:hover {
+    height: 21vh;
+}
+
+
+
+
+
+
+.news {
+    background-image: url('./food/informationCards/news.jpg');
+}
+
+.cooperation {
+    background-image: url('./food/informationCards/cooperation.jpg');
+}
+
+.legends {
+    background-image: url('./food/informationCards/legends.jpg');
+}
+
+
+
+
+
+
+/* меню */
+
+.main-block {
+    background-color: #ffffff;
+}
+
+.menu-line {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 1vh;
+    padding: 1vh;
+    border-bottom: 1px solid #8f8f8f;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: #ffffff;
+    border-radius: 7px;
+}
+
+.food {
+    
+    flex: 1;
+    width: 10vh;
+    
+    margin: 1px;
+    font-size: 2vh;
+    background: none;
+    border: none;
+
+}
+.food:hover {
+    color: #2f00ff;
+    transition: 0.3s;
+}
+
+.products-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.card {
+    margin: 1vh;
+    width: 30vh;
+    height: 55vh;
+    background-color: rgb(247, 247, 247);
+    border: 2px solid #d7d7d7;
+    border-radius: 8px;
+    overflow: hidden;
+    padding: 1vh;
+    
+}
+
+.product-name {
+    text-decoration: double;
+    font-weight: 600;
+    font-size: 2vh;
+}
+
+
+.product-image {
+    width: 100%;
+    height: 20vh
+}
+
+.product-description {
+    width: 100%;
+    height: 5vh;
+    color: #5a5a5a;
+    font-size: 1.5vh;
+    
+    
+}
+
+.price-buy {
+    display: flex;
+    flex-wrap: wrap;
+    font-size: 1.5vh;
+}
+
+.product-size {
+    font-size: 2vh;
+    margin-top: 10vh;
+}
+
+.product-price {
+    font-weight: 600;
+    font-size: 2vh;
+}
+
+.buy {
+    color: rgb(54, 54, 255);
+    border: 1px solid #2f00ff;
+    border-radius: 3px;
+    overflow:auto;
+    font-size: 1.5vh;
+    margin: 1vh;
+    padding: 1vh;
+    height: 4vh;
+}
+
+
+.minus, .plus, .count {
+    width: 3vh;
+    height: 3vh;
+    justify-content: center;
+}
+
+.advertising {
+    width: 100%;
+    height: 40vh;
+    background-color: #ffffff;
+    margin-bottom: 0px;
+    display: flex;
+    padding: 2vh;
+}
+
+.description {
+    width: 60vh;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 2vh;
+    margin-left: 6vh;
+}
+
+
+
+
+.swiper {
+   width: 19vh;
+    height: 33vh;
+    
+    z-index: 100;
+  }
+
+  
+  .swiper-slide {
+    
+    
+    display: flex; 
+    align-items: center;
+    justify-content: right;
+    color: rgb(255, 54, 54);
+    font-weight: bold;
+    
+  }
+
+   .genshin {
+    background-image: url(/food/informationCards/genshin.jpg);
+    background-repeat: no-repeat;
+
+    }
+   .smuzi {
+    background-image: url('/food/informationCards/smuzi.jpg');
+    background-repeat: no-repeat;
+    
+   }
+   .smuzi1 {
+    background-image: url(/food/informationCards/smuzi1.jpg);
+    background-repeat: no-repeat;
+    
+   }
+@font-face {
+  font-family: 'Norse-Bold'; 
+  src: url('./food/fontFamily/Norse-Bold.ttf') format('truetype');
+}
